@@ -1,6 +1,8 @@
-# 顶部导航：对齐原站 mizuki 的菜单结构
-# 原站分组：Home / Blog(Archive·Categories·Tags) / My(Anime·Diary·Gallery·Devices) / About / Others
-# 功能页按要求暂留空，因此这里只保留已启用的入口
+# 顶部导航
+#
+# 原站 mizuki 的菜单分组为 Home / Blog(Archive·Categories·Tags) / My(Anime·Diary·Gallery·Devices)
+# / About / Others。功能页尚未迁入数据、已在各自 yaml 中关闭，指向已关闭页面的入口会被
+# 主题自动裁掉，所以这里只列真正可用的入口。
 
 links:
   - preset: "Home"
@@ -8,8 +10,6 @@ links:
   - preset: "Categories"
   - preset: "Tags"
   - preset: "About"
-  - preset: "Friends"
-  - preset: "Series"
   - name: "GitHub"
     url: "https://github.com/Yoyolp"
     icon: "fa7-brands:github"
