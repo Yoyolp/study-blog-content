@@ -1,0 +1,17 @@
+# 顶部导航：对齐原站 mizuki 的菜单结构
+# 原站分组：Home / Blog(Archive·Categories·Tags) / My(Anime·Diary·Gallery·Devices) / About / Others
+# 功能页按要求暂留空，因此这里只保留已启用的入口
+
+links:
+  - preset: "Home"
+  - preset: "Archive"
+  - preset: "Categories"
+  - preset: "Tags"
+  - preset: "About"
+  - preset: "Friends"
+  - preset: "Series"
+  - name: "GitHub"
+    url: "https://github.com/Yoyolp"
+    icon: "fa7-brands:github"
+    external: true
+    pageKey: "github"

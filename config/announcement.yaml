@@ -1,0 +1,9 @@
+# 公告栏：沿用原站 announcementConfig
+title: ""
+content: "欢迎来到我的博客！这里将分享我的日常与技术学习笔记。~(∠・ω< )⌒★ "
+closable: true
+link:
+  enable: true
+  text: "Learn More"
+  url: "/about/"
+  external: false

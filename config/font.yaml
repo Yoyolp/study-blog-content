@@ -1,0 +1,79 @@
+# 字体配置
+#
+# 与原站对比：
+#   - 原站正文字体 ZenMaruGothic、中文萝莉体，新站使用主题默认的 Outfit + 悠哉圆体
+#   - 关键改动：全部走改为 local 本地字体文件，不再使用 fontsource 包
+#     原因：Astro 的 optimizedFallbacks 需要访问 cdn.jsdelivr.net 获取字体度量，
+#     该 CDN 在部分网络环境不可达会导致构建失败。本地文件不触发任何外部请求。
+#
+# 本地字体文件位于内容仓 assets/fonts/，映射到主题仓 src/assets/fonts/。
+
+mode: "custom"
+
+fontFamilies:
+  # 正文西文字体
+  - id: "outfit-body"
+    family: "Outfit"
+    role: "body"
+    source: "local"
+    variants:
+      - file: "src/assets/fonts/outfit-latin-400-normal.woff2"
+        weight: 400
+        style: "normal"
+      - file: "src/assets/fonts/outfit-latin-500-normal.woff2"
+        weight: 500
+        style: "normal"
+      - file: "src/assets/fonts/outfit-latin-700-normal.woff2"
+        weight: 700
+        style: "normal"
+    fallback: ["ui-sans-serif", "system-ui", "sans-serif"]
+    display: "swap"
+    preload: false
+
+  # 中日韩字体（悠哉圆体，主题自带完整 TTF，构建期做子集裁剪）
+  - id: "yozai-cjk"
+    family: "Yozai Medium"
+    role: "cjk"
+    source: "local"
+    variants:
+      - file: "src/assets/fonts/Yozai-Medium.ttf"
+        weight: 500
+        style: "normal"
+    fallback: ["system-ui", "sans-serif"]
+    display: "swap"
+    preload: false
+
+  # 代码等宽字体
+  - id: "jetbrains-mono"
+    family: "JetBrains Mono"
+    role: "mono"
+    source: "local"
+    variants:
+      - file: "src/assets/fonts/jetbrains-mono-latin-wght-normal.woff2"
+        weight: "100 800"
+        style: "normal"
+      - file: "src/assets/fonts/jetbrains-mono-latin-wght-italic.woff2"
+        weight: "100 800"
+        style: "italic"
+    fallback:
+      - "ui-monospace"
+      - "SFMono-Regular"
+      - "Menlo"
+      - "Monaco"
+      - "Consolas"
+      - "monospace"
+    display: "swap"
+    preload: false
+
+subsetting:
+  enable: true
+  includeContent: true
+  includeI18n: true
+  includeConfig: true
+  includeCommon: true
+  # 当前网络访问不到 Meting 接口，关闭远程歌词抓取避免构建期等待
+  allowRemoteText: false
+
+budget:
+  maxTotalBytes: 6291456
+  maxFamilyBytes: 4194304

@@ -1,0 +1,9 @@
+{
+	"schemaVersion": 1,
+	"name": "supercornman-content",
+	"description": "超级玉米人博客的内容仓：文章、站点配置、图片与字体",
+	"theme": {
+		"repository": "https://github.com/LyraVoid/Shirone",
+		"version": "2.0.5"
+	}
+}

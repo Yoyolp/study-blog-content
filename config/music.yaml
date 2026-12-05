@@ -1,0 +1,12 @@
+# 音乐播放器：沿用原站 musicPlayerConfig
+# 原站使用 meting（kugou，歌单 14164869977），这里保持一致的曲库来源
+enable: true
+provider: "meting"
+meting:
+  server: "kugou"
+  type: "playlist"
+  id: "14164869977"
+  api: "https://meting.mysqil.com/api?server=:server&type=:type&id=:id&auth=:auth&r=:r"
+  preload: "none"
+defaultVolume: 0.7
+defaultMode: "sequence"

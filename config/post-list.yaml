@@ -1,0 +1,6 @@
+# 文章列表：沿用原站 postListLayout（列表模式，允许访客切换）
+pageSize: 8
+layout:
+  mode: "list"
+  cover: "right"
+  cardWidth: "regular"

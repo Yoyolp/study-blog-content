@@ -1,0 +1,13 @@
+# 博主资料：由 mizuki 的 profileConfig 迁移而来
+
+avatar: "assets/images/avatar.webp"
+name: "超级玉米人"
+bio: "时间Cia不多llo~(∠・ω< )⌒★"
+
+links:
+  - name: "Bilibili"
+    icon: "fa7-brands:bilibili"
+    url: "https://space.bilibili.com/660582986"
+  - name: "GitHub"
+    icon: "fa7-brands:github"
+    url: "https://github.com/Yoyolp"

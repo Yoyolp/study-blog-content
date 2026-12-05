@@ -1,0 +1,72 @@
+# 站点基础配置：由 mizuki 的 src/config.ts 迁移而来
+# 未声明的字段沿用 Shirone 主题默认值
+
+title: "超级玉米人的博客"
+subtitle: "Ciallo ~"
+site: "https://yoyolp.github.io/"
+base: "/"
+
+lang: "zh_CN"
+timeZone: "Asia/Shanghai"
+
+# 原站 themeColor.hue = 60（暖黄）
+themeColor:
+  hue: 60
+  fixed: false
+
+wallpaperMode:
+  defaultMode: "banner"
+
+# 横幅：桌面 6 张 / 移动 6 张，沿用原站素材
+banner:
+  src:
+    desktop:
+      - "assets/images/banner/desktop/1.webp"
+      - "assets/images/banner/desktop/2.webp"
+      - "assets/images/banner/desktop/3.webp"
+      - "assets/images/banner/desktop/4.webp"
+      - "assets/images/banner/desktop/5.webp"
+      - "assets/images/banner/desktop/6.webp"
+    mobile:
+      - "assets/images/banner/mobile/1.webp"
+      - "assets/images/banner/mobile/2.webp"
+      - "assets/images/banner/mobile/3.webp"
+      - "assets/images/banner/mobile/4.webp"
+      - "assets/images/banner/mobile/5.webp"
+      - "assets/images/banner/mobile/6.webp"
+  position: "center"
+  dim:
+    enable: true
+    opacity: 0.24
+  homeText:
+    enable: true
+    title: "超级玉米人の部屋"
+    subtitle:
+      - "Ciallo ~(∠・ω< )⌒ ⭐"
+      - "特別なことはないけど、君がいると十分です"
+      - "今でもあなたは私の光"
+      - "君ってさ、知らないうちに私の毎日になってたよ"
+      - "君と話すと、なんか毎日がちょっと楽しくなるんだ"
+      - "今日はなんでもない日。でも、ちょっとだけいい日"
+    typewriter:
+      enable: true
+      speed: 100
+      deleteSpeed: 50
+      pauseTime: 2000
+      loop: true
+  carousel:
+    enable: true
+    interval: 3000
+  waves:
+    enable: true
+
+toc:
+  enable: true
+  depth: 2
+
+progressIndicator:
+  style: "dual"
+
+# 原站使用 public/favicon/favicon.ico
+favicon:
+  - src: "/favicon.ico"

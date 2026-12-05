@@ -1,0 +1,42 @@
+# 侧栏编排：对齐原站 sidebarLayoutConfig
+# 原站顺序：profile / announcement / music-sidebar / categories / tags / card-toc / site-stats / calendar
+# 功能页（番剧、相册等）暂未启用，因此相关 widget 不挂载
+
+enable: true
+arrangement: "dual"
+side: "left"
+
+components:
+  - type: "profile"
+    enable: true
+    slot: "top"
+  - type: "announcement"
+    enable: true
+    slot: "top"
+    pages: ["home"]
+  - type: "music"
+    enable: true
+    slot: "top"
+  - type: "categories"
+    enable: true
+    slot: "sticky"
+    collapseAfter: 5
+  - type: "tags"
+    enable: true
+    slot: "sticky"
+    collapseAfter: 20
+    # 原站标签在右侧栏位，这里放副栏
+    column: "secondary"
+  - type: "stats"
+    enable: true
+    slot: "top"
+    column: "secondary"
+  - type: "calendar"
+    enable: true
+    slot: "sticky"
+    column: "secondary"
+    startOfWeek: "mon"
+  - type: "toc"
+    enable: true
+    slot: "sticky"
+    pages: ["post"]
