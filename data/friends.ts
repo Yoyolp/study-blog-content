@@ -19,7 +19,24 @@ export interface FriendItem {
 }
 
 // 友情链接数据。迁移期间留空，尚未从旧站导入。
-export const friendsData: FriendItem[] = [];
+export const friendsData: FriendItem[] = [
+	{
+    	id: 1,
+    	title: "Mizuki",
+    	imgurl: "https://avatars.githubusercontent.com/u/…",
+    	desc: "Another Fuwari-based blog theme with docs",
+    	siteurl: "https://mizuki.mysqil.com",
+    	tags: ["Blog", "Theme"],
+	},
+	{
+    	id: 2,
+    	title: "Shirone",
+    	imgurl: "https://avatars.githubusercontent.com/u/…",
+    	desc: "Another Fuwari-based blog theme with docs",
+    	siteurl: "https://docs.shirone.mysqil.com",
+    	tags: ["Blog", "Theme"],
+	},
+];
 
 // 获取所有友情链接数据（稳定顺序，测试可复现）
 export function getFriendsList(): FriendItem[] {
