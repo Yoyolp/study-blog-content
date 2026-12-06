@@ -1,12 +1,19 @@
-# 音乐播放器：沿用原站 musicPlayerConfig
-# 原站使用 meting（kugou，歌单 14164869977），这里保持一致的曲库来源
+# 音乐播放器：对齐原站 musicPlayerConfig
+#
+# 原站用 mode: "local"（本地 5 首 mp3），不是 meting。曲目清单在
+# data/music.ts，音频与封面在 public/assets/music/{url,cover}/。
+#
+# 原站的 musicPlayerConfig 里同时写了 meting_api / id / server / type，
+# 但因为 mode 是 "local"，那些字段不生效；这里保留成注释备查。
 enable: true
-provider: "meting"
-meting:
-  server: "kugou"
-  type: "playlist"
-  id: "14164869977"
-  api: "https://meting.mysqil.com/api?server=:server&type=:type&id=:id&auth=:auth&r=:r"
-  preload: "none"
+provider: "local"
 defaultVolume: 0.7
 defaultMode: "sequence"
+
+# ── 若日后改回远端歌单，取消下面注释并把 provider 改成 "meting" ──
+# meting:
+#   server: "kugou"
+#   type: "playlist"
+#   id: "14164869977"
+#   api: "https://meting.mysqil.com/api?server=:server&type=:type&id=:id&auth=:auth&r=:r"
+#   preload: "none"
