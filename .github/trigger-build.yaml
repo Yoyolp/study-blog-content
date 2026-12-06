@@ -1,0 +1,12 @@
+name: Trigger Theme Rebuild
+on:
+  push:
+    branches: [ main ]  # 或 master，取决于你内容仓库的主分支名
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call Cloudflare Deploy Hook
+        run: |
+          curl -fsS -X POST "${{ secrets.CF_DEPLOY_HOOK }}"
